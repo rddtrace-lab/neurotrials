@@ -1,9 +1,9 @@
 {
- "snapshot_date": "2026-12-06",
+ "snapshot_date": "2026-12-07",
  "base_rules": "moduleA v2.8",
  "n_trials": 2206,
  "n_in_scope": 1738,
  "n_active_in_scope": 297,
- "snapshot_md5": "63cc389eb0cdd5e3eab243282e3cfe32",
+ "snapshot_md5": "006c2c10a2037ae378d54dc7935dd671",
  "rules": "moduleA v2.8"
 }
