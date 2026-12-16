@@ -3,7 +3,7 @@
  "base_rules": "moduleA v2.8",
  "n_trials": 2207,
  "n_in_scope": 1739,
- "n_active_in_scope": 298,
- "snapshot_md5": "26fa273f2327c4a6b503bcb780876ce4",
+ "n_active_in_scope": 297,
+ "snapshot_md5": "f6a90b7422322d05c55adaf93d8f3800",
  "rules": "moduleA v2.8"
 }
